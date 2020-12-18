@@ -1,0 +1,1 @@
+Welcome to the wiki for `@toreda/strong-types` package.
